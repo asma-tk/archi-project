@@ -160,4 +160,4 @@ uvicorn main:app --reload --port 8010
 ## Notes
 
 - Frontends call the gateway (`8005`) first, then fall back to direct APIs (`8000` / `8002`) if needed.
-- The `backend_cases` service exposes FastAPI on container port `8002`, mapped to host port `8000`.
+- The `backend_cases` service exposes FastAPI on container port `8002`, mapped to host port `8000`.# archi-project
